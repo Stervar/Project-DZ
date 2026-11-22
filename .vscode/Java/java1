@@ -1,0 +1,11 @@
+Iterator<Customer> iterator = listCustomers.iterator();
+while (iterator.hasNext()) {
+    Customer current = iterator.next();
+    if (current.getBalance() <= 0) { 
+        iterator.remove();
+    }
+}
+
+for (Customer c : listCustomers) {
+    System.out.println(c);
+}
